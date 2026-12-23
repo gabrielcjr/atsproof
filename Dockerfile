@@ -1,5 +1,5 @@
-# Lean Python 3.11 base image
-FROM python:3.11-slim
+# Lean Python 3.15 base image
+FROM python:3.15-slim
 
 # Prevent Python from buffering stdout/stderr and writing .pyc files
 ENV PYTHONDONTWRITEBYTECODE=1 \
